@@ -1,0 +1,427 @@
+[
+  {
+    "name": "John Lackey",
+    "team": "Los Angeles Angels",
+    "date": "2006-07-07",
+    "score": 18.448521916411824,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 1,
+      "er": 0,
+      "bb": 0,
+      "k": 10,
+      "pitches": 109,
+      "strikes": 77,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2006-09-05",
+    "score": 17.605263157894736,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 0,
+      "bb": 1,
+      "k": 12,
+      "pitches": 95,
+      "strikes": 70,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Jake Peavy",
+    "team": "San Diego Padres",
+    "date": "2006-09-02",
+    "score": 16.846491228070178,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 1,
+      "bb": 2,
+      "k": 14,
+      "pitches": 114,
+      "strikes": 77,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Erik Bedard",
+    "team": "Baltimore Orioles",
+    "date": "2006-06-21",
+    "score": 16.44642857142857,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 12,
+      "pitches": 105,
+      "strikes": 75,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Jason Schmidt",
+    "team": "San Francisco Giants",
+    "date": "2006-06-06",
+    "score": 16.20206093189964,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 7,
+      "er": 1,
+      "bb": 1,
+      "k": 16,
+      "pitches": 124,
+      "strikes": 81,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Dontrelle Willis",
+    "team": "Florida Marlins",
+    "date": "2006-09-10",
+    "score": 15.928051001821494,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 0,
+      "bb": 1,
+      "k": 12,
+      "pitches": 122,
+      "strikes": 80,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Dave Bush",
+    "team": "Milwaukee Brewers",
+    "date": "2006-09-10",
+    "score": 15.710249042145593,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 5,
+      "er": 0,
+      "bb": 0,
+      "k": 10,
+      "pitches": 116,
+      "strikes": 85,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Francisco Liriano",
+    "team": "Minnesota Twins",
+    "date": "2006-07-02",
+    "score": 15.158980582524272,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 3,
+      "er": 0,
+      "bb": 1,
+      "k": 12,
+      "pitches": 103,
+      "strikes": 71,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "John Lackey",
+    "team": "Los Angeles Angels",
+    "date": "2006-09-28",
+    "score": 14.98611111111111,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 4,
+      "er": 0,
+      "bb": 0,
+      "k": 11,
+      "pitches": 108,
+      "strikes": 71,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Rich Hill",
+    "team": "Chicago Cubs",
+    "date": "2006-09-16",
+    "score": 14.969397363465161,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 1,
+      "k": 10,
+      "pitches": 118,
+      "strikes": 85,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2006-06-13",
+    "score": 14.852941176470589,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 5,
+      "er": 1,
+      "bb": 0,
+      "k": 13,
+      "pitches": 102,
+      "strikes": 75,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Devern Hansack",
+    "team": "Boston Red Sox",
+    "date": "2006-10-01",
+    "score": 14.832786885245902,
+    "vag": false,
+    "stats": {
+      "ip": 5,
+      "h": 0,
+      "er": 0,
+      "bb": 1,
+      "k": 6,
+      "pitches": 61,
+      "strikes": 42,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Roger Clemens",
+    "team": "Houston Astros",
+    "date": "2006-07-30",
+    "score": 14.592857142857142,
+    "vag": false,
+    "stats": {
+      "ip": 7,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 9,
+      "pitches": 90,
+      "strikes": 57,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "John Lackey",
+    "team": "Los Angeles Angels",
+    "date": "2006-07-14",
+    "score": 14.537383177570094,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 5,
+      "er": 0,
+      "bb": 2,
+      "k": 10,
+      "pitches": 107,
+      "strikes": 74,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "CC Sabathia",
+    "team": "Cleveland Indians",
+    "date": "2006-05-24",
+    "score": 14.117647058823529,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 6,
+      "er": 0,
+      "bb": 0,
+      "k": 8,
+      "pitches": 102,
+      "strikes": 76,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Esteban Loaiza",
+    "team": "Oakland Athletics",
+    "date": "2006-08-23",
+    "score": 14.063106796116505,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 0,
+      "k": 7,
+      "pitches": 103,
+      "strikes": 73,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "John Patterson",
+    "team": "Washington Nationals",
+    "date": "2006-04-15",
+    "score": 14.041666666666666,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 3,
+      "er": 1,
+      "bb": 1,
+      "k": 13,
+      "pitches": 108,
+      "strikes": 75,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Brandon Webb",
+    "team": "Arizona Diamondbacks",
+    "date": "2006-05-20",
+    "score": 14.03960396039604,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 1,
+      "k": 8,
+      "pitches": 101,
+      "strikes": 70,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Chris Carpenter",
+    "team": "St. Louis Cardinals",
+    "date": "2006-07-14",
+    "score": 14.009900990099009,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 7,
+      "pitches": 101,
+      "strikes": 68,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Jake Peavy",
+    "team": "San Diego Padres",
+    "date": "2006-05-11",
+    "score": 13.8781127129751,
+    "vag": false,
+    "stats": {
+      "ip": 7,
+      "h": 2,
+      "er": 0,
+      "bb": 2,
+      "k": 13,
+      "pitches": 109,
+      "strikes": 69,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Scott Kazmir",
+    "team": "Tampa Bay Devil Rays",
+    "date": "2006-07-03",
+    "score": 13.716666666666667,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 2,
+      "k": 10,
+      "pitches": 120,
+      "strikes": 84,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Jeff Francis",
+    "team": "Colorado Rockies",
+    "date": "2006-07-24",
+    "score": 13.689922480620154,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 8,
+      "pitches": 129,
+      "strikes": 88,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Brandon Webb",
+    "team": "Arizona Diamondbacks",
+    "date": "2006-09-15",
+    "score": 13.64622641509434,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 6,
+      "er": 1,
+      "bb": 0,
+      "k": 10,
+      "pitches": 106,
+      "strikes": 81,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2006-08-15",
+    "score": 13.640151515151516,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 3,
+      "er": 0,
+      "bb": 1,
+      "k": 9,
+      "pitches": 99,
+      "strikes": 67,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Ben Sheets",
+    "team": "Milwaukee Brewers",
+    "date": "2006-09-12",
+    "score": 13.595,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 1,
+      "bb": 0,
+      "k": 10,
+      "pitches": 100,
+      "strikes": 73,
+      "hbp": 0
+    }
+  }
+]

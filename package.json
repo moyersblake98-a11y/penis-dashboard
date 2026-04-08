@@ -1,0 +1,13 @@
+{
+  "name": "penis-dashboard",
+  "version": "1.0.0",
+  "description": "P.E.N.I.S MLB dashboard",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

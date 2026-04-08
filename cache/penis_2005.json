@@ -1,0 +1,427 @@
+[
+  {
+    "name": "John Patterson",
+    "team": "Washington Nationals",
+    "date": "2005-08-04",
+    "score": 19.197318007662837,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 0,
+      "k": 13,
+      "pitches": 116,
+      "strikes": 84,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Chris Carpenter",
+    "team": "St. Louis Cardinals",
+    "date": "2005-06-25",
+    "score": 17.990291262135923,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 0,
+      "k": 11,
+      "pitches": 103,
+      "strikes": 68,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Chris Carpenter",
+    "team": "St. Louis Cardinals",
+    "date": "2005-06-14",
+    "score": 17.573684210526316,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 1,
+      "er": 0,
+      "bb": 1,
+      "k": 10,
+      "pitches": 95,
+      "strikes": 68,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Roy Halladay",
+    "team": "Toronto Blue Jays",
+    "date": "2005-05-29",
+    "score": 17.09090909090909,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 10,
+      "pitches": 99,
+      "strikes": 72,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Randy Johnson",
+    "team": "New York Yankees",
+    "date": "2005-07-26",
+    "score": 16.472938144329895,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 11,
+      "pitches": 97,
+      "strikes": 71,
+      "hbp": 1
+    }
+  },
+  {
+    "name": "Pedro Martínez",
+    "team": "New York Mets",
+    "date": "2005-06-07",
+    "score": 16.36868686868687,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 1,
+      "bb": 1,
+      "k": 12,
+      "pitches": 110,
+      "strikes": 80,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Josh Beckett",
+    "team": "Florida Marlins",
+    "date": "2005-04-10",
+    "score": 16.34141414141414,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 5,
+      "er": 0,
+      "bb": 1,
+      "k": 11,
+      "pitches": 110,
+      "strikes": 78,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Rich Harden",
+    "team": "Oakland Athletics",
+    "date": "2005-07-14",
+    "score": 16.14375,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 8,
+      "pitches": 80,
+      "strikes": 61,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2005-06-08",
+    "score": 16.093457943925234,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 0,
+      "k": 9,
+      "pitches": 107,
+      "strikes": 78,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Mark Buehrle",
+    "team": "Chicago White Sox",
+    "date": "2005-04-16",
+    "score": 16.03301886792453,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 1,
+      "bb": 1,
+      "k": 12,
+      "pitches": 106,
+      "strikes": 73,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Chris Carpenter",
+    "team": "St. Louis Cardinals",
+    "date": "2005-07-17",
+    "score": 15.899122807017545,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 0,
+      "bb": 0,
+      "k": 9,
+      "pitches": 114,
+      "strikes": 81,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Carlos Zambrano",
+    "team": "Chicago Cubs",
+    "date": "2005-07-22",
+    "score": 15.880414312617702,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 1,
+      "bb": 0,
+      "k": 12,
+      "pitches": 118,
+      "strikes": 78,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Roger Clemens",
+    "team": "Houston Astros",
+    "date": "2005-08-13",
+    "score": 15.573863636363637,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 0,
+      "bb": 0,
+      "k": 9,
+      "pitches": 88,
+      "strikes": 63,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2005-08-12",
+    "score": 15.368686868686869,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 0,
+      "bb": 1,
+      "k": 9,
+      "pitches": 110,
+      "strikes": 80,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Tom Glavine",
+    "team": "New York Mets",
+    "date": "2005-09-29",
+    "score": 15.341985428051002,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 2,
+      "er": 0,
+      "bb": 2,
+      "k": 11,
+      "pitches": 122,
+      "strikes": 73,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Randy Johnson",
+    "team": "New York Yankees",
+    "date": "2005-06-16",
+    "score": 14.95050505050505,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 5,
+      "er": 1,
+      "bb": 0,
+      "k": 11,
+      "pitches": 110,
+      "strikes": 86,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Jake Peavy",
+    "team": "San Diego Padres",
+    "date": "2005-06-20",
+    "score": 14.931451612903226,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 2,
+      "er": 0,
+      "bb": 1,
+      "k": 13,
+      "pitches": 124,
+      "strikes": 77,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Brad Radke",
+    "team": "Minnesota Twins",
+    "date": "2005-05-05",
+    "score": 14.602564102564102,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 0,
+      "bb": 0,
+      "k": 8,
+      "pitches": 117,
+      "strikes": 86,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "CC Sabathia",
+    "team": "Cleveland Indians",
+    "date": "2005-09-07",
+    "score": 14.577669902912621,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 1,
+      "bb": 0,
+      "k": 10,
+      "pitches": 103,
+      "strikes": 74,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Kip Wells",
+    "team": "Pittsburgh Pirates",
+    "date": "2005-07-05",
+    "score": 14.522497704315885,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 3,
+      "k": 12,
+      "pitches": 121,
+      "strikes": 78,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Johan Santana",
+    "team": "Minnesota Twins",
+    "date": "2005-09-17",
+    "score": 14.49004424778761,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 4,
+      "er": 0,
+      "bb": 2,
+      "k": 13,
+      "pitches": 113,
+      "strikes": 84,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Adam Eaton",
+    "team": "San Diego Padres",
+    "date": "2005-10-02",
+    "score": 14.472689075630251,
+    "vag": false,
+    "stats": {
+      "ip": 7,
+      "h": 1,
+      "er": 0,
+      "bb": 1,
+      "k": 11,
+      "pitches": 102,
+      "strikes": 71,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Tim Hudson",
+    "team": "Atlanta Braves",
+    "date": "2005-04-18",
+    "score": 14.346491228070176,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 4,
+      "er": 0,
+      "bb": 1,
+      "k": 9,
+      "pitches": 114,
+      "strikes": 77,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Jeff Weaver",
+    "team": "Los Angeles Dodgers",
+    "date": "2005-08-28",
+    "score": 13.85204081632653,
+    "vag": false,
+    "stats": {
+      "ip": 8,
+      "h": 7,
+      "er": 0,
+      "bb": 0,
+      "k": 10,
+      "pitches": 98,
+      "strikes": 72,
+      "hbp": 0
+    }
+  },
+  {
+    "name": "Roy Halladay",
+    "team": "Toronto Blue Jays",
+    "date": "2005-04-29",
+    "score": 13.700483091787438,
+    "vag": false,
+    "stats": {
+      "ip": 9,
+      "h": 3,
+      "er": 0,
+      "bb": 1,
+      "k": 9,
+      "pitches": 115,
+      "strikes": 75,
+      "hbp": 1
+    }
+  }
+]

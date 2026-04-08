@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>P.E.N.I.S Dashboard</title>
+  <style>
+    body { background:#0b0f14; color:#fff; font-family:Arial,sans-serif; padding:20px; }
+    h1 { text-align:center; color:#00ff99; letter-spacing:2px; }
+
+    .tabs { display:flex; justify-content:center; gap:10px; margin-bottom:20px; flex-wrap:wrap; }
+    .tab { padding:10px 20px; background:#1a222c; cursor:pointer; border-radius:6px; }
+    .active { background:#00ff99; color:#000; font-weight:bold; }
+
+    .content { display:none; }
+    .show { display:block; }
+
+    input, button {
+      padding:10px;
+      margin:5px;
+      border:none;
+      border-radius:6px;
+      font-size:14px;
+    }
+
+    button { background:#00ff99; font-weight:bold; cursor:pointer; }
+
+    .card {
+      max-width:560px;
+      margin:auto;
+      background:#11161d;
+      padding:20px;
+      border-radius:10px;
+      text-align:center;
+    }
+
+    table {
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+      background:#11161d;
+      border-radius:10px;
+      overflow:hidden;
+    }
+
+    th, td {
+      padding:10px;
+      text-align:center;
+      border-bottom:1px solid #222;
+    }
+
+    tr:hover { background:#1f2a36; }
+    .top { background:#1a3d2f; }
+    .good { color:#00ff99; font-weight:bold; }
+    .vag { color:#ff4d4d; font-weight:bold; }
+    .banner { text-align:center; margin:15px 0; font-size:20px; color:#ffd700; font-weight:bold; }
+    .result { margin-top:20px; font-size:30px; font-weight:bold; }
+    .team-cell { display:flex; align-items:center; justify-content:center; gap:8px; }
+    .team-cell img { width:24px; height:24px; }
+
+    .progress-wrap {
+      margin-top:12px;
+      width:100%;
+      background:#222;
+      border-radius:999px;
+      overflow:hidden;
+      height:20px;
+    }
+
+    .progress-bar {
+      height:100%;
+      width:0%;
+      background:#00ff99;
+      transition:width .25s ease;
+    }
+
+    .muted { color:#aaa; text-align:center; margin-top:8px; }
+  </style>
+</head>
+<body>
+
+<h1>🔥 P.E.N.I.S 🔥</h1>
+
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('leaderboard', event)">Leaderboard</div>
+  <div class="tab" onclick="switchTab('calculator', event)">Custom P.E.N.I.S</div>
+  <div class="tab" onclick="switchTab('history', event)">Historical Hogs</div>
+</div>
+
+<div id="leaderboard" class="content show">
+  <div style="text-align:center;">
+    <input type="date" id="date">
+    <button onclick="loadData()">Load</button>
+  </div>
+
+  <div id="hogBanner" class="banner"></div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Player</th>
+        <th>Team</th>
+        <th>P.E.N.I.S</th>
+      </tr>
+    </thead>
+    <tbody id="table"></tbody>
+  </table>
+</div>
+
+<div id="calculator" class="content">
+  <div class="card">
+    <h2>Custom P.E.N.I.S Calculator</h2>
+
+    <div>
+      IP <input id="ip">
+      H <input id="h">
+      ER <input id="er">
+    </div>
+    <div>
+      BB <input id="bb">
+      HBP <input id="hbp">
+      K <input id="k">
+    </div>
+    <div>
+      Pitches <input id="pitches">
+      Strikes <input id="strikes">
+    </div>
+    <div>
+      Win <input type="checkbox" id="win">
+      Loss <input type="checkbox" id="loss">
+    </div>
+
+    <button onclick="calculateManual()">Calculate</button>
+    <div id="result" class="result"></div>
+  </div>
+</div>
+
+<div id="history" class="content">
+  <div style="text-align:center;">
+    <input id="year" placeholder="Enter Year (2024)">
+    <button onclick="loadHistory()">Load Top 25</button>
+  </div>
+
+  <div class="progress-wrap">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+  <div id="progressText" class="muted"></div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Player</th>
+        <th>Date</th>
+        <th>P.E.N.I.S</th>
+      </tr>
+    </thead>
+    <tbody id="historyTable"></tbody>
+  </table>
+</div>
+
+<script>
+const logos = {
+  "Arizona Diamondbacks": "https://www.mlbstatic.com/team-logos/109.svg",
+  "Atlanta Braves": "https://www.mlbstatic.com/team-logos/144.svg",
+  "Baltimore Orioles": "https://www.mlbstatic.com/team-logos/110.svg",
+  "Boston Red Sox": "https://www.mlbstatic.com/team-logos/111.svg",
+  "Chicago Cubs": "https://www.mlbstatic.com/team-logos/112.svg",
+  "Chicago White Sox": "https://www.mlbstatic.com/team-logos/145.svg",
+  "Cincinnati Reds": "https://www.mlbstatic.com/team-logos/113.svg",
+  "Cleveland Guardians": "https://www.mlbstatic.com/team-logos/114.svg",
+  "Colorado Rockies": "https://www.mlbstatic.com/team-logos/115.svg",
+  "Detroit Tigers": "https://www.mlbstatic.com/team-logos/116.svg",
+  "Houston Astros": "https://www.mlbstatic.com/team-logos/117.svg",
+  "Kansas City Royals": "https://www.mlbstatic.com/team-logos/118.svg",
+  "Los Angeles Angels": "https://www.mlbstatic.com/team-logos/108.svg",
+  "Los Angeles Dodgers": "https://www.mlbstatic.com/team-logos/119.svg",
+  "Miami Marlins": "https://www.mlbstatic.com/team-logos/146.svg",
+  "Milwaukee Brewers": "https://www.mlbstatic.com/team-logos/158.svg",
+  "Minnesota Twins": "https://www.mlbstatic.com/team-logos/142.svg",
+  "New York Mets": "https://www.mlbstatic.com/team-logos/121.svg",
+  "New York Yankees": "https://www.mlbstatic.com/team-logos/147.svg",
+  "Oakland Athletics": "https://www.mlbstatic.com/team-logos/133.svg",
+  "Philadelphia Phillies": "https://www.mlbstatic.com/team-logos/143.svg",
+  "Pittsburgh Pirates": "https://www.mlbstatic.com/team-logos/134.svg",
+  "San Diego Padres": "https://www.mlbstatic.com/team-logos/135.svg",
+  "San Francisco Giants": "https://www.mlbstatic.com/team-logos/137.svg",
+  "Seattle Mariners": "https://www.mlbstatic.com/team-logos/136.svg",
+  "St. Louis Cardinals": "https://www.mlbstatic.com/team-logos/138.svg",
+  "Tampa Bay Rays": "https://www.mlbstatic.com/team-logos/139.svg",
+  "Texas Rangers": "https://www.mlbstatic.com/team-logos/140.svg",
+  "Toronto Blue Jays": "https://www.mlbstatic.com/team-logos/141.svg",
+  "Washington Nationals": "https://www.mlbstatic.com/team-logos/120.svg"
+};
+
+function switchTab(tab, e) {
+  document.querySelectorAll(".content").forEach(c => c.classList.remove("show"));
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  document.getElementById(tab).classList.add("show");
+  e.target.classList.add("active");
+}
+
+function convertIP(ip) {
+  const w = Math.floor(ip);
+  const d = +(ip - w).toFixed(1);
+  if (d === 0.1) return w + 1 / 3;
+  if (d === 0.2) return w + 2 / 3;
+  return ip;
+}
+
+function calculatePenis(s, decision) {
+  const ip = convertIP(s.ip);
+  if (!ip || !s.pitches) return null;
+
+  const efficiency = Math.max(-3, Math.min(3, 15 - s.pitches / ip));
+
+  let score =
+    1.5 * (s.strikes / s.pitches) +
+    s.k -
+    (s.bb + s.hbp) -
+    0.5 * s.h -
+    s.er +
+    efficiency +
+    2;
+
+  if (s.h === 0) score += 2.5;
+  if (ip >= 9) score += 1.5;
+  if (s.er === 0) score += 1.5;
+  if (ip >= 9 && s.h === 0 && s.bb === 0 && s.hbp === 0) score += 5;
+  if (decision === "W") score += 1;
+  if (decision === "L") score -= 1;
+
+  return score;
+}
+
+function calculateManual() {
+  const stats = {
+    ip: parseFloat(document.getElementById("ip").value),
+    h: parseInt(document.getElementById("h").value || "0", 10),
+    er: parseInt(document.getElementById("er").value || "0", 10),
+    bb: parseInt(document.getElementById("bb").value || "0", 10),
+    hbp: parseInt(document.getElementById("hbp").value || "0", 10),
+    k: parseInt(document.getElementById("k").value || "0", 10),
+    pitches: parseInt(document.getElementById("pitches").value || "0", 10),
+    strikes: parseInt(document.getElementById("strikes").value || "0", 10)
+  };
+
+  const decision =
+    document.getElementById("win").checked ? "W" :
+    document.getElementById("loss").checked ? "L" : "";
+
+  const score = calculatePenis(stats, decision);
+  const result = document.getElementById("result");
+
+  if (score === null || Number.isNaN(score)) {
+    result.innerHTML = `<span class="vag">Invalid</span>`;
+    return;
+  }
+
+  result.innerHTML =
+    score < 1
+      ? `<span class="vag">VAG</span>`
+      : `<span class="good">${score.toFixed(2)} ${score >= 12 ? "🐗" : ""}</span>`;
+}
+
+async function loadData() {
+  const date = document.getElementById("date").value;
+  const table = document.getElementById("table");
+  const banner = document.getElementById("hogBanner");
+
+  table.innerHTML = `<tr><td colspan="4">Loading...</td></tr>`;
+  banner.innerHTML = "";
+
+  const res = await fetch(`/api/leaderboard?date=${encodeURIComponent(date)}`);
+  const data = await res.json();
+
+  const results = data.results || [];
+  results.sort((a, b) => b.score - a.score);
+
+  if (results.length > 0) {
+    const top = results[0];
+    banner.innerHTML =
+      top.score >= 12
+        ? `🏆 HOG OF THE DAY: ${top.name} (${top.score.toFixed(2)} 🐗)`
+        : `🚫 No Hogs Today`;
+  }
+
+  table.innerHTML = "";
+  for (const [i, p] of results.entries()) {
+    const row = document.createElement("tr");
+    if (i === 0) row.classList.add("top");
+
+    row.innerHTML = `
+      <td>${i + 1}</td>
+      <td>${p.name}</td>
+      <td>
+        <div class="team-cell">
+          <img src="${logos[p.team] || ""}" alt="">
+          <span>${p.team}</span>
+        </div>
+      </td>
+      <td class="${p.vag ? "vag" : "good"}">
+        ${p.vag ? "VAG" : `${p.score.toFixed(2)} ${p.score >= 12 ? "🐗" : ""}`}
+      </td>
+    `;
+    table.appendChild(row);
+  }
+}
+
+async function loadHistory() {
+  const year = document.getElementById("year").value.trim();
+  const historyTable = document.getElementById("historyTable");
+  const progressBar = document.getElementById("progressBar");
+  const progressText = document.getElementById("progressText");
+
+  historyTable.innerHTML = `<tr><td colspan="4">Preparing...</td></tr>`;
+  progressBar.style.width = "0%";
+  progressText.textContent = "";
+
+  const start = await fetch(`/api/history?year=${encodeURIComponent(year)}`).then(r => r.json());
+
+  if (start.error) {
+    historyTable.innerHTML = `<tr><td colspan="4">${start.error}</td></tr>`;
+    return;
+  }
+
+  async function poll() {
+    const status = await fetch(`/api/history-progress?year=${encodeURIComponent(year)}`).then(r => r.json());
+
+    if (status.error) {
+      progressText.textContent = status.error;
+      return;
+    }
+
+    if (status.done && status.results) {
+      progressBar.style.width = "100%";
+      progressText.textContent = status.cached ? "⚡ Loaded from cache" : "✅ Loaded & cached";
+      renderHistory(status.results);
+      return;
+    }
+
+    progressBar.style.width = `${status.percent || 0}%`;
+    progressText.textContent = `Loading ${status.percent || 0}%`;
+    setTimeout(poll, 700);
+  }
+
+  poll();
+}
+
+function renderHistory(results) {
+  const historyTable = document.getElementById("historyTable");
+  historyTable.innerHTML = "";
+
+  results.forEach((p, i) => {
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td>${i + 1}</td>
+      <td>${p.name}</td>
+      <td>${p.date}</td>
+      <td class="${p.score < 1 ? "vag" : "good"}">
+        ${p.score < 1 ? "VAG" : `${p.score.toFixed(2)} ${p.score >= 12 ? "🐗" : ""}`}
+      </td>
+    `;
+    historyTable.appendChild(row);
+  });
+}
+</script>
+
+</body>
+</html>
