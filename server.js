@@ -4,7 +4,7 @@ const fsp = require("fs/promises");
 const path = require("path");
 
 const app = express();
-const PORT = 3001;
+const PORT = 3000;
 
 const PUBLIC_DIR = path.join(__dirname, "public");
 const CACHE_DIR = path.join(__dirname, "cache");
